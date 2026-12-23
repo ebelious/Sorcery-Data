@@ -1,0 +1,2879 @@
+[
+  {
+    "artist": "Various",
+    "attack": null,
+    "category": "Spell",
+    "cost": null,
+    "defence": null,
+    "elements": [],
+    "finish": "Curio",
+    "flavorText": "",
+    "hasBack": false,
+    "keywords": [],
+    "label": "Nine early designs",
+    "life": null,
+    "name": "9-Piece Collage",
+    "number": 1,
+    "printedAt": "2023-06-22T07:00:00.000Z",
+    "product": "Booster",
+    "provenance": "https://www.collectorarthouse.com/curio/alpha/9-piece-collage",
+    "rarity": "Curio",
+    "rulesText": "",
+    "set": "Alpha",
+    "setCode": "001",
+    "slot": null,
+    "slug": "001-9_piece_collage-b-c",
+    "subTypes": [],
+    "thresholds": {
+      "air": 0,
+      "earth": 0,
+      "fire": 0,
+      "water": 0
+    },
+    "type": "Curio",
+    "typeText": "",
+    "umbrellas": []
+  },
+  {
+    "artist": "Drew Tucker",
+    "attack": null,
+    "baseSlug": "001-belfry-b-s",
+    "category": "Spell",
+    "cost": 3,
+    "defence": null,
+    "elements": [],
+    "finish": "Curio",
+    "flavorText": "",
+    "hasBack": false,
+    "keywords": [],
+    "label": "Early design",
+    "life": null,
+    "mechanics": [
+      "Untap"
+    ],
+    "name": "Belfry",
+    "number": 1,
+    "printedAt": "2023-06-22T07:00:00.000Z",
+    "product": "Booster",
+    "provenance": "https://www.collectorarthouse.com/curio/alpha/belfry",
+    "rarity": "Elite",
+    "rulesText": "At the end of your turn, untap all nearby allies.",
+    "set": "Alpha",
+    "setCode": "001",
+    "slot": "Elite",
+    "slug": "001-belfry-b-c",
+    "subTypes": [
+      "Monument"
+    ],
+    "thresholds": {
+      "air": 0,
+      "earth": 0,
+      "fire": 0,
+      "water": 0
+    },
+    "type": "Artifact",
+    "typeText": "",
+    "umbrellas": []
+  },
+  {
+    "artist": "Michal Nagypal",
+    "attack": null,
+    "baseSlug": "001-plague_of_frogs-b-s",
+    "category": "Spell",
+    "cost": null,
+    "defence": null,
+    "elements": [],
+    "finish": "Curio",
+    "flavorText": "",
+    "hasBack": false,
+    "keywords": [],
+    "label": "Early Plague of Frogs",
+    "life": null,
+    "name": "Bloom of Frogs",
+    "number": 1,
+    "printedAt": "2023-06-22T07:00:00.000Z",
+    "product": "Booster",
+    "provenance": "https://www.collectorarthouse.com/curio/alpha/bloom-of-frogs",
+    "rarity": "Curio",
+    "rulesText": "",
+    "set": "Alpha",
+    "setCode": "001",
+    "slot": null,
+    "slug": "001-bloom_of_frogs-b-c",
+    "subTypes": [],
+    "thresholds": {
+      "air": 0,
+      "earth": 0,
+      "fire": 0,
+      "water": 0
+    },
+    "type": "Magic",
+    "typeText": "",
+    "umbrellas": []
+  },
+  {
+    "artist": "",
+    "attack": 3,
+    "baseSlug": "001-bosk_troll-b-s",
+    "category": "Spell",
+    "cost": 2,
+    "defence": 3,
+    "elements": [
+      "Earth"
+    ],
+    "finish": "Curio",
+    "flavorText": "",
+    "hasBack": false,
+    "keywords": [],
+    "label": "Erik's Curio Game back",
+    "life": null,
+    "name": "Bosk Troll",
+    "number": 1,
+    "printedAt": "2023-06-22T07:00:00.000Z",
+    "product": "Booster",
+    "provenance": "https://www.collectorarthouse.com/curio/alpha/bosk-troll",
+    "rarity": "Ordinary",
+    "rulesText": "",
+    "set": "Alpha",
+    "setCode": "001",
+    "slot": "Ordinary",
+    "slug": "001-bosk_troll-b-c",
+    "subTypes": [
+      "Troll"
+    ],
+    "thresholds": {
+      "air": 0,
+      "earth": 1,
+      "fire": 0,
+      "water": 0
+    },
+    "type": "Minion",
+    "typeText": "",
+    "umbrellas": []
+  },
+  {
+    "artist": "",
+    "attack": 3,
+    "baseSlug": "001-bridge_troll-b-s",
+    "category": "Spell",
+    "cost": 4,
+    "defence": 3,
+    "elements": [
+      "Water"
+    ],
+    "finish": "Curio",
+    "flavorText": "",
+    "hasBack": false,
+    "keywords": [],
+    "label": "Erik's Curio Game back",
+    "life": null,
+    "mechanics": [
+      "Mana"
+    ],
+    "name": "Bridge Troll",
+    "number": 1,
+    "printedAt": "2023-06-22T07:00:00.000Z",
+    "product": "Booster",
+    "provenance": "https://www.collectorarthouse.com/curio/alpha/bridge-troll",
+    "rarity": "Exceptional",
+    "rulesText": "Whenever an enemy attacks Bridge Troll, they must spend all of their remaining mana to give to you on your next turn.",
+    "set": "Alpha",
+    "setCode": "001",
+    "slot": "Exceptional",
+    "slug": "001-bridge_troll-b-c",
+    "subTypes": [
+      "Troll"
+    ],
+    "thresholds": {
+      "air": 0,
+      "earth": 0,
+      "fire": 0,
+      "water": 1
+    },
+    "type": "Minion",
+    "typeText": "",
+    "umbrellas": []
+  },
+  {
+    "artist": "",
+    "attack": 3,
+    "baseSlug": "001-cave_trolls-b-s",
+    "category": "Spell",
+    "cost": 3,
+    "defence": 3,
+    "elements": [
+      "Earth"
+    ],
+    "finish": "Curio",
+    "flavorText": "",
+    "hasBack": false,
+    "keywords": [
+      "Burrowing"
+    ],
+    "label": "Erik's Curio Game back",
+    "life": null,
+    "name": "Cave Trolls",
+    "number": 1,
+    "printedAt": "2023-06-22T07:00:00.000Z",
+    "product": "Booster",
+    "provenance": "https://www.collectorarthouse.com/curio/alpha/cave-trolls",
+    "rarity": "Ordinary",
+    "rulesText": "Burrowing",
+    "set": "Alpha",
+    "setCode": "001",
+    "slot": "Ordinary",
+    "slug": "001-cave_trolls-b-c",
+    "subTypes": [
+      "Troll"
+    ],
+    "thresholds": {
+      "air": 0,
+      "earth": 1,
+      "fire": 0,
+      "water": 0
+    },
+    "type": "Minion",
+    "typeText": "",
+    "umbrellas": []
+  },
+  {
+    "artist": "Frank Frazetta",
+    "attack": 4,
+    "baseSlug": "001-death_dealer-b-s",
+    "category": "Spell",
+    "cost": 7,
+    "defence": 4,
+    "elements": [
+      "Fire"
+    ],
+    "finish": "Curio",
+    "flavorText": "",
+    "hasBack": false,
+    "keywords": [
+      "Genesis"
+    ],
+    "label": "Frazetta art",
+    "life": null,
+    "mechanics": [
+      "Removal"
+    ],
+    "name": "Death Dealer",
+    "number": 1,
+    "printedAt": "2023-06-22T07:00:00.000Z",
+    "product": "Booster",
+    "provenance": "https://www.collectorarthouse.com/curio/alpha/death-dealer",
+    "rarity": "Unique",
+    "rulesText": "Genesis → Kill all other minions.",
+    "set": "Alpha",
+    "setCode": "001",
+    "slot": "Unique",
+    "slug": "001-death_dealer-b-c",
+    "subTypes": [
+      "Mortal"
+    ],
+    "thresholds": {
+      "air": 0,
+      "earth": 0,
+      "fire": 2,
+      "water": 0
+    },
+    "type": "Minion",
+    "typeText": "",
+    "umbrellas": []
+  },
+  {
+    "artist": "Gerald Brom",
+    "attack": 1,
+    "baseSlug": "001-deathspeaker-b-s",
+    "category": "Avatar",
+    "cost": null,
+    "defence": 1,
+    "elements": [],
+    "errata": [
+      {
+        "effective": "2023-06-22",
+        "text": "Tap → Play or draw a site.\n\nYou may cast one dead minion each turn, and for (0) if you're on Death's Door. Whenever you summon a minion this way, banish it."
+      },
+      {
+        "effective": "2025-11-25",
+        "reason": "The cast minion is banished; a copy is summoned (using its Genesis) and also banished, matching design intent and avoiding Bottomless Pit shenanigans where the minion could have ended up in the cemetery repeatedly.",
+        "text": "Tap → Play or draw a site.\n\nYou may banish a dead minion each turn to cast a copy of it, and for (0) if you’re on Death’s Door. The copy enters the realm, uses its Genesis, then is banished."
+      }
+    ],
+    "finish": "Curio",
+    "flavorText": "",
+    "hasBack": false,
+    "keywords": [
+      "Genesis"
+    ],
+    "label": "Brom art",
+    "life": 20,
+    "mechanics": [
+      "Copy",
+      "Recursion"
+    ],
+    "name": "Deathspeaker",
+    "number": 1,
+    "printedAt": "2023-06-22T07:00:00.000Z",
+    "product": "Booster",
+    "provenance": "https://www.collectorarthouse.com/curio/alpha/deathspeaker",
+    "rarity": null,
+    "rulesText": "Tap → Play or draw a site.\r\n\r\nYou may banish a dead minion each turn to cast a copy of it, and for (0) if you’re on Death’s Door. The copy enters the realm, uses its Genesis, then is banished.",
+    "set": "Alpha",
+    "setCode": "001",
+    "slot": "Unique",
+    "slug": "001-deathspeaker-b-c",
+    "subTypes": [],
+    "thresholds": {
+      "air": 0,
+      "earth": 0,
+      "fire": 0,
+      "water": 0
+    },
+    "type": "Avatar",
+    "typeText": "",
+    "umbrellas": []
+  },
+  {
+    "artist": "Brian Smith",
+    "attack": null,
+    "baseSlug": "001-devils_egg-b-s",
+    "category": "Spell",
+    "cost": 3,
+    "defence": null,
+    "elements": [],
+    "finish": "Curio",
+    "flavorText": "",
+    "hasBack": false,
+    "keywords": [],
+    "label": "Original painting",
+    "life": null,
+    "mechanics": [
+      "Life Loss"
+    ],
+    "name": "Devil's Egg",
+    "number": 1,
+    "printedAt": "2023-06-22T07:00:00.000Z",
+    "product": "Booster",
+    "provenance": "https://www.collectorarthouse.com/curio/alpha/devil's-egg",
+    "rarity": "Elite",
+    "rulesText": "At the end of each turn, the controller of Devil's Egg's site loses 1 life.",
+    "set": "Alpha",
+    "setCode": "001",
+    "slot": "Elite",
+    "slug": "001-devils_egg-b-c",
+    "subTypes": [
+      "Relic"
+    ],
+    "thresholds": {
+      "air": 0,
+      "earth": 0,
+      "fire": 0,
+      "water": 0
+    },
+    "type": "Artifact",
+    "typeText": "",
+    "umbrellas": []
+  },
+  {
+    "artist": "Francesca Baerald",
+    "attack": null,
+    "baseSlug": "001-eriks_curiosa-b-s",
+    "category": "Spell",
+    "cost": 1,
+    "defence": null,
+    "elements": [],
+    "finish": "Curio",
+    "flavorText": "",
+    "hasBack": false,
+    "keywords": [],
+    "label": "Sketch",
+    "life": null,
+    "mechanics": [
+      "Collection",
+      "Draw"
+    ],
+    "name": "Erik's Curiosa",
+    "number": 1,
+    "printedAt": "2023-06-22T07:00:00.000Z",
+    "product": "Booster",
+    "provenance": "https://www.collectorarthouse.com/curio/alpha/erik's-curiosa-sketch",
+    "rarity": "Unique",
+    "rulesText": "Rip Erik's Curiosa to pieces → Draw a card from your collection.",
+    "set": "Alpha",
+    "setCode": "001",
+    "slot": "Unique",
+    "slug": "001-eriks_curiosa-b-c",
+    "subTypes": [
+      "Relic"
+    ],
+    "thresholds": {
+      "air": 0,
+      "earth": 0,
+      "fire": 0,
+      "water": 0
+    },
+    "type": "Artifact",
+    "typeText": "",
+    "umbrellas": []
+  },
+  {
+    "artist": "Ian Miller",
+    "attack": 3,
+    "baseSlug": "001-free_city-b-s",
+    "category": "Site",
+    "cost": null,
+    "defence": 3,
+    "elements": [],
+    "finish": "Curio",
+    "flavorText": "",
+    "hasBack": false,
+    "keywords": [],
+    "label": "Second panel",
+    "life": null,
+    "name": "Free City",
+    "number": 1,
+    "printedAt": "2023-06-22T07:00:00.000Z",
+    "product": "Booster",
+    "provenance": "https://www.collectorarthouse.com/curio/alpha/free-city",
+    "rarity": "Exceptional",
+    "rulesText": "Once per turn, may attack or defend against enemy units here.",
+    "set": "Alpha",
+    "setCode": "001",
+    "slot": "Exceptional",
+    "slug": "001-free_city-b-c",
+    "subTypes": [],
+    "thresholds": {
+      "air": 0,
+      "earth": 0,
+      "fire": 0,
+      "water": 0
+    },
+    "type": "Site",
+    "typeText": "",
+    "umbrellas": []
+  },
+  {
+    "artist": "Drew Tucker",
+    "attack": null,
+    "baseSlug": "001-entangle_terrain-b-s",
+    "category": "Spell",
+    "cost": null,
+    "defence": null,
+    "elements": [],
+    "finish": "Curio",
+    "flavorText": "",
+    "hasBack": false,
+    "keywords": [],
+    "label": "Early Entangle Terrain",
+    "life": null,
+    "name": "Grim Tangle",
+    "number": 1,
+    "printedAt": "2023-06-22T07:00:00.000Z",
+    "product": "Booster",
+    "provenance": "https://www.collectorarthouse.com/curio/alpha/grim-tangle",
+    "rarity": "Curio",
+    "rulesText": "",
+    "set": "Alpha",
+    "setCode": "001",
+    "slot": null,
+    "slug": "001-grim_tangle-b-c",
+    "subTypes": [],
+    "thresholds": {
+      "air": 0,
+      "earth": 0,
+      "fire": 0,
+      "water": 0
+    },
+    "type": "Aura",
+    "typeText": "",
+    "umbrellas": []
+  },
+  {
+    "artist": "",
+    "attack": null,
+    "baseSlug": "001-mirror_realm-b-s",
+    "category": "Site",
+    "cost": null,
+    "defence": null,
+    "elements": [],
+    "finish": "Curio",
+    "flavorText": "",
+    "hasBack": false,
+    "keywords": [],
+    "label": "Inverted art",
+    "life": null,
+    "mechanics": [
+      "Copy"
+    ],
+    "name": "Mirror Realm",
+    "number": 1,
+    "printedAt": "2023-06-22T07:00:00.000Z",
+    "product": "Booster",
+    "provenance": "https://www.collectorarthouse.com/curio/alpha/mirror-realm",
+    "rarity": "Unique",
+    "rulesText": "This site enters the realm as a copy of another nearby site.",
+    "set": "Alpha",
+    "setCode": "001",
+    "slot": "Unique",
+    "slug": "001-mirror_realm-b-c",
+    "subTypes": [],
+    "thresholds": {
+      "air": 0,
+      "earth": 0,
+      "fire": 0,
+      "water": 0
+    },
+    "type": "Site",
+    "typeText": "",
+    "umbrellas": []
+  },
+  {
+    "artist": "Michal Nagypal",
+    "attack": null,
+    "category": "Spell",
+    "cost": 3,
+    "defence": null,
+    "elements": [
+      "Air"
+    ],
+    "finish": "Curio",
+    "flavorText": "",
+    "hasBack": false,
+    "keywords": [
+      "Submerge"
+    ],
+    "label": "Early design",
+    "life": null,
+    "mechanics": [
+      "Damage",
+      "Recursion"
+    ],
+    "name": "Murder of Crows",
+    "number": 1,
+    "printedAt": "2023-06-22T07:00:00.000Z",
+    "product": "Booster",
+    "provenance": "https://www.collectorarthouse.com/curio/alpha/murder-of-crows",
+    "rarity": "Ordinary",
+    "rulesText": "Deal 1 damage to all enemy minions on the surface. You may cast this spell from your cemetery, banishing it afterward.",
+    "set": "Alpha",
+    "setCode": "001",
+    "slot": "Ordinary",
+    "slug": "001-murder_of_crows-b-c",
+    "subTypes": [],
+    "thresholds": {
+      "air": 2,
+      "earth": 0,
+      "fire": 0,
+      "water": 0
+    },
+    "type": "Magic",
+    "typeText": "",
+    "umbrellas": []
+  },
+  {
+    "artist": "Elwira Pawlikowska",
+    "attack": null,
+    "category": "Site",
+    "cost": null,
+    "defence": null,
+    "elements": [],
+    "finish": "Curio",
+    "flavorText": "",
+    "hasBack": false,
+    "keywords": [],
+    "label": "Early Atlas site",
+    "life": null,
+    "name": "River Styx",
+    "number": 1,
+    "printedAt": "2023-06-22T07:00:00.000Z",
+    "product": "Booster",
+    "provenance": "https://www.collectorarthouse.com/curio/alpha/river-styx",
+    "rarity": "Curio",
+    "rulesText": "",
+    "set": "Alpha",
+    "setCode": "001",
+    "slot": null,
+    "slug": "001-river_styx-b-c",
+    "subTypes": [],
+    "thresholds": {
+      "air": 0,
+      "earth": 0,
+      "fire": 0,
+      "water": 0
+    },
+    "type": "Site",
+    "typeText": "",
+    "umbrellas": []
+  },
+  {
+    "artist": "Elvira Shakirova",
+    "attack": 0,
+    "baseSlug": "001-selfsame_simulacrum-b-s",
+    "category": "Spell",
+    "cost": 4,
+    "defence": 0,
+    "elements": [
+      "Water"
+    ],
+    "finish": "Curio",
+    "flavorText": "",
+    "hasBack": false,
+    "keywords": [],
+    "label": "Alternate take",
+    "life": null,
+    "mechanics": [
+      "Copy"
+    ],
+    "name": "Selfsame Simulacrum",
+    "number": 1,
+    "printedAt": "2023-06-22T07:00:00.000Z",
+    "product": "Booster",
+    "provenance": "https://www.collectorarthouse.com/curio/alpha/selfsame-simulacrum",
+    "rarity": "Elite",
+    "rulesText": "May be summoned as a basic copy of a nearby minion.",
+    "set": "Alpha",
+    "setCode": "001",
+    "slot": "Elite",
+    "slug": "001-selfsame_simulacrum-b-c",
+    "subTypes": [
+      "Faerie"
+    ],
+    "thresholds": {
+      "air": 0,
+      "earth": 0,
+      "fire": 0,
+      "water": 2
+    },
+    "type": "Minion",
+    "typeText": "",
+    "umbrellas": []
+  },
+  {
+    "artist": "",
+    "attack": 1,
+    "baseSlug": "001-sorcerer-b-s",
+    "category": "Avatar",
+    "cost": null,
+    "defence": 1,
+    "elements": [],
+    "finish": "Curio",
+    "flavorText": "",
+    "hasBack": false,
+    "keywords": [],
+    "label": "Gridlord back",
+    "life": 20,
+    "mechanics": [
+      "Draw"
+    ],
+    "name": "Sorcerer",
+    "number": 1,
+    "printedAt": "2023-06-22T07:00:00.000Z",
+    "product": "Booster",
+    "provenance": "https://www.collectorarthouse.com/curio/alpha/gridlord-sorcerer",
+    "rarity": null,
+    "rulesText": "Tap → Play or draw a site.\r\n\r\nTap → Draw a spell.",
+    "set": "Alpha",
+    "setCode": "001",
+    "slot": "Unique",
+    "slug": "001-sorcerer-b-c",
+    "subTypes": [],
+    "thresholds": {
+      "air": 0,
+      "earth": 0,
+      "fire": 0,
+      "water": 0
+    },
+    "type": "Avatar",
+    "typeText": "",
+    "umbrellas": []
+  },
+  {
+    "artist": "Michal Nagypal",
+    "attack": null,
+    "baseSlug": "001-windblast-b-s",
+    "category": "Spell",
+    "cost": 2,
+    "defence": null,
+    "elements": [
+      "Air"
+    ],
+    "finish": "Curio",
+    "flavorText": "",
+    "hasBack": false,
+    "keywords": [],
+    "label": "Unused art",
+    "life": null,
+    "mechanics": [
+      "Movement"
+    ],
+    "name": "Windblast",
+    "number": 1,
+    "printedAt": "2023-06-22T07:00:00.000Z",
+    "product": "Booster",
+    "provenance": "https://www.collectorarthouse.com/curio/alpha/windblast",
+    "rarity": "Exceptional",
+    "rulesText": "Push everything atop sites one step in a cardinal direction.",
+    "set": "Alpha",
+    "setCode": "001",
+    "slot": "Exceptional",
+    "slug": "001-windblast-b-c",
+    "subTypes": [],
+    "thresholds": {
+      "air": 1,
+      "earth": 0,
+      "fire": 0,
+      "water": 0
+    },
+    "type": "Magic",
+    "typeText": "",
+    "umbrellas": []
+  },
+  {
+    "artist": "Jeff Easley",
+    "attack": 2,
+    "baseSlug": "002-adept_illusionist-b-s",
+    "category": "Spell",
+    "cost": 2,
+    "defence": 2,
+    "elements": [
+      "Water"
+    ],
+    "finish": "Curio",
+    "flavorText": "",
+    "hasBack": false,
+    "keywords": [
+      "Spellcaster"
+    ],
+    "label": "Inverted art",
+    "life": null,
+    "mechanics": [
+      "Search",
+      "Summon"
+    ],
+    "name": "Adept Illusionist",
+    "number": 2,
+    "printedAt": "2023-10-06T07:00:00.000Z",
+    "product": "Booster",
+    "provenance": "https://www.collectorarthouse.com/curio/beta/adept-illusionist",
+    "rarity": "Elite",
+    "rulesText": "Spellcaster\r\n\r\nTap → Search your hand, cemetery, or spellbook for another Adept Illusionist and summon it nearby. Shuffle if needed.",
+    "set": "Beta",
+    "setCode": "002",
+    "slot": "Elite",
+    "slug": "002-adept_illusionist-b-c",
+    "subTypes": [
+      "Mortal"
+    ],
+    "thresholds": {
+      "air": 0,
+      "earth": 0,
+      "fire": 0,
+      "water": 2
+    },
+    "type": "Minion",
+    "typeText": "",
+    "umbrellas": []
+  },
+  {
+    "artist": "Séverine Pineaux",
+    "attack": 1,
+    "baseSlug": "001-avatar_of_air-b-f",
+    "category": "Avatar",
+    "cost": null,
+    "defence": 1,
+    "elements": [],
+    "finish": "Curio",
+    "flavorText": "",
+    "hasBack": false,
+    "keywords": [],
+    "label": "Sketch",
+    "life": 20,
+    "mechanics": [
+      "Movement"
+    ],
+    "name": "Avatar of Air",
+    "number": 2,
+    "printedAt": "2023-10-06T07:00:00.000Z",
+    "product": "Booster",
+    "provenance": "https://www.collectorarthouse.com/curio/beta/avatar-of-air-sketch",
+    "rarity": null,
+    "rulesText": "Tap → Play or draw a site.\r\n\r\nOnce on your turn, if you occupy an Air site, you may fly a unit atop it to a nearby site.",
+    "set": "Beta",
+    "setCode": "002",
+    "slot": "Unique",
+    "slug": "002-avatar_of_air-b-c",
+    "subTypes": [],
+    "thresholds": {
+      "air": 0,
+      "earth": 0,
+      "fire": 0,
+      "water": 0
+    },
+    "type": "Avatar",
+    "typeText": "",
+    "umbrellas": []
+  },
+  {
+    "artist": "Séverine Pineaux",
+    "attack": 1,
+    "baseSlug": "001-avatar_of_earth-b-f",
+    "category": "Avatar",
+    "cost": null,
+    "defence": 1,
+    "elements": [],
+    "finish": "Curio",
+    "flavorText": "",
+    "hasBack": false,
+    "keywords": [],
+    "label": "Sketch",
+    "life": 20,
+    "name": "Avatar of Earth",
+    "number": 2,
+    "printedAt": "2023-10-06T07:00:00.000Z",
+    "product": "Booster",
+    "provenance": "https://www.collectorarthouse.com/curio/beta/avatar-of-earth-sketch",
+    "rarity": null,
+    "rulesText": "Tap → Play or draw a site.\r\n\r\nYou have +1 power for each nearby earth site.",
+    "set": "Beta",
+    "setCode": "002",
+    "slot": "Unique",
+    "slug": "002-avatar_of_earth-b-c",
+    "subTypes": [],
+    "thresholds": {
+      "air": 0,
+      "earth": 0,
+      "fire": 0,
+      "water": 0
+    },
+    "type": "Avatar",
+    "typeText": "",
+    "umbrellas": []
+  },
+  {
+    "artist": "Séverine Pineaux",
+    "attack": 1,
+    "baseSlug": "001-avatar_of_fire-b-f",
+    "category": "Avatar",
+    "cost": null,
+    "defence": 1,
+    "elements": [],
+    "finish": "Curio",
+    "flavorText": "",
+    "hasBack": false,
+    "keywords": [],
+    "label": "Sketch",
+    "life": 20,
+    "mechanics": [
+      "Damage",
+      "Projectile"
+    ],
+    "name": "Avatar of Fire",
+    "number": 2,
+    "printedAt": "2023-10-06T07:00:00.000Z",
+    "product": "Booster",
+    "provenance": "https://www.collectorarthouse.com/curio/beta/avatar-of-fire-sketch",
+    "rarity": null,
+    "rulesText": "Tap → Play or draw a site.\r\n\r\nTap → This turn, fire sites in your hand are also Fireballs.",
+    "set": "Beta",
+    "setCode": "002",
+    "slot": "Unique",
+    "slug": "002-avatar_of_fire-b-c",
+    "subTypes": [],
+    "thresholds": {
+      "air": 0,
+      "earth": 0,
+      "fire": 0,
+      "water": 0
+    },
+    "type": "Avatar",
+    "typeText": "",
+    "umbrellas": []
+  },
+  {
+    "artist": "Séverine Pineaux",
+    "attack": 1,
+    "baseSlug": "001-avatar_of_water-b-f",
+    "category": "Avatar",
+    "cost": null,
+    "defence": 1,
+    "elements": [],
+    "finish": "Curio",
+    "flavorText": "",
+    "hasBack": false,
+    "keywords": [
+      "Flood"
+    ],
+    "label": "Sketch",
+    "life": 20,
+    "mechanics": [
+      "Movement",
+      "Terraform"
+    ],
+    "name": "Avatar of Water",
+    "number": 2,
+    "printedAt": "2023-10-06T07:00:00.000Z",
+    "product": "Booster",
+    "provenance": "https://www.collectorarthouse.com/curio/beta/avatar-of-water-sketch",
+    "rarity": null,
+    "rulesText": "Tap → Play or draw a site.\r\n\r\nTap → Flood a site adjacent to your body of water until you do so again. You may teleport there.",
+    "set": "Beta",
+    "setCode": "002",
+    "slot": "Unique",
+    "slug": "002-avatar_of_water-b-c",
+    "subTypes": [],
+    "thresholds": {
+      "air": 0,
+      "earth": 0,
+      "fire": 0,
+      "water": 0
+    },
+    "type": "Avatar",
+    "typeText": "",
+    "umbrellas": []
+  },
+  {
+    "artist": "",
+    "attack": null,
+    "baseSlug": "002-black_obelisk-b-s",
+    "category": "Spell",
+    "cost": 3,
+    "defence": null,
+    "elements": [],
+    "finish": "Curio",
+    "flavorText": "",
+    "hasBack": false,
+    "keywords": [],
+    "label": "Early design",
+    "life": null,
+    "mechanics": [
+      "Life Loss",
+      "Mana"
+    ],
+    "name": "Black Obelisk",
+    "number": 2,
+    "printedAt": "2023-10-06T07:00:00.000Z",
+    "product": "Booster",
+    "provenance": "https://www.collectorarthouse.com/curio/beta/black-obelisk",
+    "rarity": "Elite",
+    "rulesText": "Black Obelisk's site has “At the start of your turn, lose 2 life and gain ② this turn.”",
+    "set": "Beta",
+    "setCode": "002",
+    "slot": "Elite",
+    "slug": "002-black_obelisk-b-c",
+    "subTypes": [
+      "Monument"
+    ],
+    "thresholds": {
+      "air": 0,
+      "earth": 0,
+      "fire": 0,
+      "water": 0
+    },
+    "type": "Artifact",
+    "typeText": "",
+    "umbrellas": []
+  },
+  {
+    "artist": "Jeff Easley",
+    "attack": null,
+    "baseSlug": "002-critical_strike-b-s",
+    "category": "Spell",
+    "cost": 2,
+    "defence": null,
+    "elements": [
+      "Fire"
+    ],
+    "finish": "Curio",
+    "flavorText": "",
+    "hasBack": false,
+    "keywords": [],
+    "label": "Box-topper art, foil front",
+    "life": null,
+    "mechanics": [
+      "Buff"
+    ],
+    "name": "Critical Strike",
+    "number": 2,
+    "printedAt": "2023-10-06T07:00:00.000Z",
+    "product": "Booster",
+    "provenance": "https://www.collectorarthouse.com/curio/beta/critical-strike",
+    "rarity": "Ordinary",
+    "rulesText": "The next time an ally strikes a unit this turn, it deals double damage.",
+    "set": "Beta",
+    "setCode": "002",
+    "slot": "Ordinary",
+    "slug": "002-critical_strike-b-c",
+    "subTypes": [],
+    "thresholds": {
+      "air": 0,
+      "earth": 0,
+      "fire": 1,
+      "water": 0
+    },
+    "type": "Magic",
+    "typeText": "",
+    "umbrellas": []
+  },
+  {
+    "artist": "",
+    "attack": 4,
+    "baseSlug": "002-east_west_dragon-b-s",
+    "category": "Spell",
+    "cost": 5,
+    "defence": 4,
+    "elements": [
+      "Air"
+    ],
+    "finish": "Curio",
+    "flavorText": "",
+    "hasBack": false,
+    "keywords": [
+      "Airborne",
+      "Movement"
+    ],
+    "label": "West-East Dragon",
+    "life": null,
+    "name": "East-West Dragon",
+    "number": 2,
+    "printedAt": "2023-10-06T07:00:00.000Z",
+    "product": "Booster",
+    "provenance": "https://www.collectorarthouse.com/curio/beta/west-east-dragon",
+    "rarity": "Elite",
+    "rulesText": "Airborne\r\n\r\nMoves freely sideways.",
+    "set": "Beta",
+    "setCode": "002",
+    "slot": "Elite",
+    "slug": "002-east_west_dragon-b-c",
+    "subTypes": [
+      "Dragon"
+    ],
+    "thresholds": {
+      "air": 2,
+      "earth": 0,
+      "fire": 0,
+      "water": 0
+    },
+    "type": "Minion",
+    "typeText": "",
+    "umbrellas": []
+  },
+  {
+    "artist": "Francesca Baerald",
+    "attack": null,
+    "baseSlug": "001-eriks_curiosa-b-s",
+    "category": "Spell",
+    "cost": 1,
+    "defence": null,
+    "elements": [],
+    "finish": "Curio",
+    "flavorText": "",
+    "hasBack": false,
+    "keywords": [],
+    "label": "Alpha symbol in Beta",
+    "life": null,
+    "mechanics": [
+      "Collection",
+      "Draw"
+    ],
+    "name": "Erik's Curiosa",
+    "number": 2,
+    "printedAt": "2023-10-06T07:00:00.000Z",
+    "product": "Booster",
+    "provenance": "https://www.collectorarthouse.com/curio/beta/erik's-curiosa",
+    "rarity": "Unique",
+    "rulesText": "Rip Erik's Curiosa to pieces → Draw a card from your collection.",
+    "set": "Beta",
+    "setCode": "002",
+    "slot": "Unique",
+    "slug": "002-eriks_curiosa-b-c",
+    "subTypes": [
+      "Relic"
+    ],
+    "thresholds": {
+      "air": 0,
+      "earth": 0,
+      "fire": 0,
+      "water": 0
+    },
+    "type": "Artifact",
+    "typeText": "",
+    "umbrellas": []
+  },
+  {
+    "artist": "Brian Smith",
+    "attack": null,
+    "baseSlug": "002-extinguish-b-s",
+    "category": "Spell",
+    "cost": 3,
+    "defence": null,
+    "elements": [
+      "Water"
+    ],
+    "finish": "Curio",
+    "flavorText": "",
+    "hasBack": false,
+    "keywords": [],
+    "label": "Early painting",
+    "life": null,
+    "mechanics": [
+      "Banish",
+      "Removal"
+    ],
+    "name": "Extinguish",
+    "number": 2,
+    "printedAt": "2023-10-06T07:00:00.000Z",
+    "product": "Booster",
+    "provenance": "https://www.collectorarthouse.com/curio/beta/extinguish",
+    "rarity": "Ordinary",
+    "rulesText": "Banish all fire minions and fire auras occupying target site up to two steps away.",
+    "set": "Beta",
+    "setCode": "002",
+    "slot": "Ordinary",
+    "slug": "002-extinguish-b-c",
+    "subTypes": [],
+    "thresholds": {
+      "air": 0,
+      "earth": 0,
+      "fire": 0,
+      "water": 2
+    },
+    "type": "Magic",
+    "typeText": "",
+    "umbrellas": []
+  },
+  {
+    "artist": "Séverine Pineaux",
+    "attack": 2,
+    "baseSlug": "002-far_east_assassin-b-s",
+    "category": "Spell",
+    "cost": 2,
+    "defence": 2,
+    "elements": [
+      "Fire"
+    ],
+    "finish": "Curio",
+    "flavorText": "",
+    "hasBack": false,
+    "keywords": [
+      "Stealth"
+    ],
+    "label": "Pineaux art",
+    "life": null,
+    "mechanics": [
+      "Damage"
+    ],
+    "name": "Far East Assassin",
+    "number": 2,
+    "printedAt": "2023-10-06T07:00:00.000Z",
+    "product": "Booster",
+    "provenance": "https://www.collectorarthouse.com/curio/beta/far-east-assassin",
+    "rarity": "Elite",
+    "rulesText": "Stealth\r\n\r\nTap → Far East Assassin throws an artifact he carries at target adjacent unit. It takes damage equal to the artifact's mana cost.",
+    "set": "Beta",
+    "setCode": "002",
+    "slot": "Elite",
+    "slug": "002-far_east_assassin-b-c",
+    "subTypes": [
+      "Mortal"
+    ],
+    "thresholds": {
+      "air": 0,
+      "earth": 0,
+      "fire": 1,
+      "water": 0
+    },
+    "type": "Minion",
+    "typeText": "",
+    "umbrellas": []
+  },
+  {
+    "artist": "Elvira Shakirova",
+    "attack": 3,
+    "baseSlug": "002-guile_sirens-b-s",
+    "category": "Spell",
+    "cost": 3,
+    "defence": 3,
+    "elements": [
+      "Water"
+    ],
+    "finish": "Curio",
+    "flavorText": "",
+    "hasBack": false,
+    "keywords": [
+      "Submerge"
+    ],
+    "label": "Pledge-pack art, foil front",
+    "life": null,
+    "mechanics": [
+      "Movement"
+    ],
+    "name": "Guile Sirens",
+    "number": 2,
+    "printedAt": "2023-10-06T07:00:00.000Z",
+    "product": "Booster",
+    "provenance": "https://www.collectorarthouse.com/curio/beta/guile-sirens",
+    "rarity": "Exceptional",
+    "rulesText": "Submerge\r\n\r\nAt the start of your turn, force target nearby enemy minion to take a step toward Guile Sirens.",
+    "set": "Beta",
+    "setCode": "002",
+    "slot": "Exceptional",
+    "slug": "002-guile_sirens-b-c",
+    "subTypes": [
+      "Merfolk"
+    ],
+    "thresholds": {
+      "air": 0,
+      "earth": 0,
+      "fire": 0,
+      "water": 2
+    },
+    "type": "Minion",
+    "typeText": "",
+    "umbrellas": []
+  },
+  {
+    "artist": "Melissa Benson",
+    "attack": 6,
+    "baseSlug": "002-infernal_legion-b-s",
+    "category": "Spell",
+    "cost": 6,
+    "defence": 6,
+    "elements": [
+      "Fire"
+    ],
+    "finish": "Curio",
+    "flavorText": "",
+    "hasBack": false,
+    "keywords": [],
+    "label": "Benson art",
+    "life": null,
+    "mechanics": [
+      "Damage"
+    ],
+    "name": "Infernal Legion",
+    "number": 2,
+    "printedAt": "2023-10-06T07:00:00.000Z",
+    "product": "Booster",
+    "provenance": "https://www.collectorarthouse.com/curio/beta/infernal-legion",
+    "rarity": "Elite",
+    "rulesText": "At the end of your turn, deal 3 damage to each other adjacent unit.",
+    "set": "Beta",
+    "setCode": "002",
+    "slot": "Elite",
+    "slug": "002-infernal_legion-b-c",
+    "subTypes": [
+      "Undead"
+    ],
+    "thresholds": {
+      "air": 0,
+      "earth": 0,
+      "fire": 3,
+      "water": 0
+    },
+    "type": "Minion",
+    "typeText": "",
+    "umbrellas": [
+      "Evil"
+    ]
+  },
+  {
+    "artist": "",
+    "attack": null,
+    "baseSlug": "002-shifting_sands-b-s",
+    "category": "Site",
+    "cost": null,
+    "defence": null,
+    "elements": [
+      "Fire"
+    ],
+    "finish": "Curio",
+    "flavorText": "",
+    "hasBack": false,
+    "keywords": [
+      "Genesis"
+    ],
+    "label": "Precon lines",
+    "life": null,
+    "name": "Shifting Sands",
+    "number": 2,
+    "printedAt": "2023-10-06T07:00:00.000Z",
+    "product": "Booster",
+    "provenance": "https://www.collectorarthouse.com/curio/beta/shifting-sands",
+    "rarity": "Exceptional",
+    "rulesText": "Genesis → Reactivate the Genesis abilities of your nearby Deserts.",
+    "set": "Beta",
+    "setCode": "002",
+    "slot": "Exceptional",
+    "slug": "002-shifting_sands-b-c",
+    "subTypes": [],
+    "thresholds": {
+      "air": 0,
+      "earth": 0,
+      "fire": 1,
+      "water": 0
+    },
+    "type": "Site",
+    "typeText": "",
+    "umbrellas": []
+  },
+  {
+    "artist": "Gadu Duaso",
+    "attack": 3,
+    "baseSlug": "002-sirian_templar-b-s",
+    "category": "Spell",
+    "cost": 3,
+    "defence": 3,
+    "elements": [
+      "Earth"
+    ],
+    "finish": "Curio",
+    "flavorText": "",
+    "hasBack": false,
+    "keywords": [],
+    "label": "Box-topper art, foil front",
+    "life": null,
+    "name": "Sirian Templar",
+    "number": 2,
+    "printedAt": "2023-10-06T07:00:00.000Z",
+    "product": "Booster",
+    "provenance": "https://www.collectorarthouse.com/curio/beta/sirian-templar",
+    "rarity": "Exceptional",
+    "rulesText": "Takes no damage from Demon, Spirit, or Undead minions.",
+    "set": "Beta",
+    "setCode": "002",
+    "slot": "Exceptional",
+    "slug": "002-sirian_templar-b-c",
+    "subTypes": [
+      "Mortal"
+    ],
+    "thresholds": {
+      "air": 0,
+      "earth": 2,
+      "fire": 0,
+      "water": 0
+    },
+    "type": "Minion",
+    "typeText": "",
+    "umbrellas": []
+  },
+  {
+    "artist": "",
+    "attack": null,
+    "baseSlug": "002-spear_of_destiny-b-s",
+    "category": "Spell",
+    "cost": 5,
+    "defence": null,
+    "elements": [],
+    "finish": "Curio",
+    "flavorText": "",
+    "hasBack": false,
+    "keywords": [],
+    "label": "Precon lines",
+    "life": null,
+    "mechanics": [
+      "Removal"
+    ],
+    "name": "Spear of Destiny",
+    "number": 2,
+    "printedAt": "2023-10-06T07:00:00.000Z",
+    "product": "Booster",
+    "provenance": "https://www.collectorarthouse.com/curio/beta/spear-of-destiny",
+    "rarity": "Unique",
+    "rulesText": "Bearer has “Tap → Throw Spear of Destiny at any minion anywhere. It teleports to that minion’s location and kills it.”",
+    "set": "Beta",
+    "setCode": "002",
+    "slot": "Unique",
+    "slug": "002-spear_of_destiny-b-c",
+    "subTypes": [
+      "Weapon"
+    ],
+    "thresholds": {
+      "air": 0,
+      "earth": 0,
+      "fire": 0,
+      "water": 0
+    },
+    "type": "Artifact",
+    "typeText": "",
+    "umbrellas": []
+  },
+  {
+    "artist": "Truitt Parrish",
+    "attack": null,
+    "baseSlug": "002-steppe-b-s",
+    "category": "Site",
+    "cost": null,
+    "defence": null,
+    "elements": [
+      "Earth",
+      "Fire"
+    ],
+    "finish": "Curio",
+    "flavorText": "",
+    "hasBack": false,
+    "keywords": [],
+    "label": "Crusade meets Jihad",
+    "life": null,
+    "name": "Steppe",
+    "number": 2,
+    "printedAt": "2023-10-06T07:00:00.000Z",
+    "product": "Booster",
+    "provenance": "https://www.collectorarthouse.com/curio/beta/steppe",
+    "rarity": "Exceptional",
+    "rulesText": "",
+    "set": "Beta",
+    "setCode": "002",
+    "slot": "Exceptional",
+    "slug": "002-steppe-b-c",
+    "subTypes": [],
+    "thresholds": {
+      "air": 0,
+      "earth": 1,
+      "fire": 1,
+      "water": 0
+    },
+    "type": "Site",
+    "typeText": "",
+    "umbrellas": []
+  },
+  {
+    "artist": "Raffaela Lerch-Cech",
+    "attack": null,
+    "category": "Site",
+    "cost": null,
+    "defence": null,
+    "elements": [],
+    "finish": "Curio",
+    "flavorText": "",
+    "hasBack": false,
+    "keywords": [],
+    "label": "Unreleased site",
+    "life": null,
+    "name": "Water Castle",
+    "number": 2,
+    "printedAt": "2023-10-06T07:00:00.000Z",
+    "product": "Booster",
+    "provenance": "https://www.collectorarthouse.com/curio/beta/water-castle",
+    "rarity": "Curio",
+    "rulesText": "",
+    "set": "Beta",
+    "setCode": "002",
+    "slot": null,
+    "slug": "002-water_castle-b-c",
+    "subTypes": [],
+    "thresholds": {
+      "air": 0,
+      "earth": 0,
+      "fire": 0,
+      "water": 0
+    },
+    "type": "Site",
+    "typeText": "",
+    "umbrellas": []
+  },
+  {
+    "artist": "",
+    "attack": 1,
+    "baseSlug": "004-archimago-b-s",
+    "category": "Avatar",
+    "cost": null,
+    "defence": 1,
+    "elements": [],
+    "finish": "Curio",
+    "flavorText": "",
+    "hasBack": false,
+    "keywords": [],
+    "label": "Spellbook",
+    "life": 20,
+    "mechanics": [
+      "Copy",
+      "Recursion"
+    ],
+    "name": "Archimago",
+    "number": 4,
+    "printedAt": "2024-10-04T07:00:00.000Z",
+    "product": "Booster",
+    "provenance": "https://cardnexus.com/en/explore/sorcery/arthurian-legends-curios/card/archimago-spellbook-164671",
+    "rarity": null,
+    "rulesText": "Tap → Play or draw a site.\r\n\r\nBanish three magic spells in your cemetery → Cast a copy of one of them.",
+    "set": "Arthurian Legends",
+    "setCode": "004",
+    "slot": "Elite",
+    "slug": "004-archimago-b-c",
+    "subTypes": [],
+    "thresholds": {
+      "air": 0,
+      "earth": 0,
+      "fire": 0,
+      "water": 0
+    },
+    "type": "Avatar",
+    "typeText": "",
+    "umbrellas": []
+  },
+  {
+    "artist": "Séverine Pineaux",
+    "attack": null,
+    "baseSlug": "004-broceliande-b-s",
+    "category": "Site",
+    "cost": null,
+    "defence": null,
+    "elements": [],
+    "finish": "Curio",
+    "flavorText": "",
+    "hasBack": false,
+    "keywords": [
+      "Genesis",
+      "Stealth"
+    ],
+    "label": "French text",
+    "life": null,
+    "mechanics": [
+      "Buff",
+      "Disable",
+      "Untap"
+    ],
+    "name": "Brocéliande",
+    "number": 4,
+    "printedAt": "2024-10-04T07:00:00.000Z",
+    "product": "Booster",
+    "provenance": "https://www.collectorarthouse.com/curio/arthurian-legends/broceliande",
+    "rarity": "Unique",
+    "rulesText": "Genesis → Untap nearby Faeries. Tap nearby Mortals. Give nearby Beasts Stealth.",
+    "set": "Arthurian Legends",
+    "setCode": "004",
+    "slot": "Unique",
+    "slug": "004-broceliande-b-c",
+    "subTypes": [],
+    "thresholds": {
+      "air": 0,
+      "earth": 0,
+      "fire": 0,
+      "water": 0
+    },
+    "type": "Site",
+    "typeText": "",
+    "umbrellas": []
+  },
+  {
+    "artist": "Marta Molina",
+    "attack": null,
+    "baseSlug": "004-dozmary_pool-b-s",
+    "category": "Site",
+    "cost": null,
+    "defence": null,
+    "elements": [
+      "Water"
+    ],
+    "finish": "Curio",
+    "flavorText": "",
+    "hasBack": false,
+    "keywords": [
+      "Genesis",
+      "Submerge"
+    ],
+    "label": "Molina art",
+    "life": null,
+    "name": "Dozmary Pool",
+    "number": 4,
+    "printedAt": "2024-10-04T07:00:00.000Z",
+    "product": "Booster",
+    "provenance": "https://www.collectorarthouse.com/curio/arthurian-legends/dozmary-pool",
+    "rarity": "Unique",
+    "rulesText": "(W)(W)(W) – Genesis → You may submerge an artifact from your hand here.",
+    "set": "Arthurian Legends",
+    "setCode": "004",
+    "slot": "Unique",
+    "slug": "004-dozmary_pool-b-c",
+    "subTypes": [],
+    "thresholds": {
+      "air": 0,
+      "earth": 0,
+      "fire": 0,
+      "water": 1
+    },
+    "type": "Site",
+    "typeText": "",
+    "umbrellas": []
+  },
+  {
+    "artist": "Elvira Shakirova",
+    "attack": 5,
+    "baseSlug": "004-king_arthur-b-s",
+    "category": "Spell",
+    "cost": 4,
+    "defence": 5,
+    "elements": [
+      "Air",
+      "Earth",
+      "Fire",
+      "Water"
+    ],
+    "finish": "Curio",
+    "flavorText": "",
+    "hasBack": false,
+    "keywords": [],
+    "label": "Gilded",
+    "life": null,
+    "name": "King Arthur",
+    "number": 4,
+    "printedAt": "2024-10-04T07:00:00.000Z",
+    "product": "Booster",
+    "provenance": "https://www.collectorarthouse.com/curio/arthurian-legends/gilded-king-arthur",
+    "rarity": "Unique",
+    "rulesText": "Players can't control cards owned by other players.",
+    "set": "Arthurian Legends",
+    "setCode": "004",
+    "slot": "Unique",
+    "slug": "004-king_arthur-b-c",
+    "subTypes": [
+      "Mortal"
+    ],
+    "thresholds": {
+      "air": 1,
+      "earth": 1,
+      "fire": 1,
+      "water": 1
+    },
+    "type": "Minion",
+    "typeText": "",
+    "umbrellas": [
+      "Royalty"
+    ]
+  },
+  {
+    "artist": "Elvira Shakirova",
+    "attack": 1,
+    "baseSlug": "004-queen_guinevere-b-s",
+    "category": "Spell",
+    "cost": 4,
+    "defence": 1,
+    "elements": [
+      "Air",
+      "Earth",
+      "Fire",
+      "Water"
+    ],
+    "finish": "Curio",
+    "flavorText": "",
+    "hasBack": false,
+    "keywords": [],
+    "label": "Gilded",
+    "life": null,
+    "mechanics": [
+      "Untap"
+    ],
+    "name": "Queen Guinevere",
+    "number": 4,
+    "printedAt": "2024-10-04T07:00:00.000Z",
+    "product": "Booster",
+    "provenance": "https://www.collectorarthouse.com/curio/arthurian-legends/gilded-queen-guinevere",
+    "rarity": "Unique",
+    "rulesText": "Once on your turn, Queen Guinevere may untap target allied minion.",
+    "set": "Arthurian Legends",
+    "setCode": "004",
+    "slot": "Unique",
+    "slug": "004-queen_guinevere-b-c",
+    "subTypes": [
+      "Mortal"
+    ],
+    "thresholds": {
+      "air": 1,
+      "earth": 1,
+      "fire": 1,
+      "water": 1
+    },
+    "type": "Minion",
+    "typeText": "",
+    "umbrellas": [
+      "Royalty"
+    ]
+  },
+  {
+    "artist": "",
+    "attack": 1,
+    "baseSlug": "004-reckless_squire-b-s",
+    "category": "Spell",
+    "cost": 3,
+    "defence": 1,
+    "elements": [
+      "Fire"
+    ],
+    "finish": "Curio",
+    "flavorText": "",
+    "hasBack": false,
+    "keywords": [
+      "Charge",
+      "Lance"
+    ],
+    "label": "CHARGE in capitals",
+    "life": null,
+    "name": "Reckless Squire",
+    "number": 4,
+    "printedAt": "2024-10-04T07:00:00.000Z",
+    "product": "Booster",
+    "provenance": "https://www.collectorarthouse.com/curio/arthurian-legends/reckless-squire",
+    "rarity": "Ordinary",
+    "rulesText": "Charge, Lance",
+    "set": "Arthurian Legends",
+    "setCode": "004",
+    "slot": "Ordinary",
+    "slug": "004-reckless_squire-b-c",
+    "subTypes": [
+      "Mortal"
+    ],
+    "thresholds": {
+      "air": 0,
+      "earth": 0,
+      "fire": 1,
+      "water": 0
+    },
+    "type": "Minion",
+    "typeText": "",
+    "umbrellas": []
+  },
+  {
+    "artist": "",
+    "attack": 1,
+    "baseSlug": "004-shameless_squire-b-s",
+    "category": "Spell",
+    "cost": 3,
+    "defence": 1,
+    "elements": [
+      "Water"
+    ],
+    "finish": "Curio",
+    "flavorText": "",
+    "hasBack": false,
+    "keywords": [
+      "Genesis",
+      "Lance"
+    ],
+    "label": "Dropped \"drops\"",
+    "life": null,
+    "mechanics": [
+      "Disable"
+    ],
+    "name": "Shameless Squire",
+    "number": 4,
+    "printedAt": "2024-10-04T07:00:00.000Z",
+    "product": "Booster",
+    "provenance": "https://www.collectorarthouse.com/curio/arthurian-legends/shameless-squire",
+    "rarity": "Ordinary",
+    "rulesText": "Lance\r\n\r\nGenesis → Tap target nearby enemy. It drops everything it's carrying.",
+    "set": "Arthurian Legends",
+    "setCode": "004",
+    "slot": "Ordinary",
+    "slug": "004-shameless_squire-b-c",
+    "subTypes": [
+      "Mortal"
+    ],
+    "thresholds": {
+      "air": 0,
+      "earth": 0,
+      "fire": 0,
+      "water": 1
+    },
+    "type": "Minion",
+    "typeText": "",
+    "umbrellas": []
+  },
+  {
+    "artist": "Elvira Shakirova",
+    "attack": 3,
+    "baseSlug": "004-sir_galahad-b-s",
+    "category": "Spell",
+    "cost": 5,
+    "defence": 6,
+    "elements": [
+      "Air",
+      "Earth"
+    ],
+    "errata": [
+      {
+        "effective": "2024-10-04",
+        "text": "Sir Galahad's strikes heal you.\n\nNearby allies take no damage from Demons, Spirits, and Undead."
+      },
+      {
+        "effective": "2025-11-25",
+        "reason": "The abilities on these cards only work when striking units, not sites. This matches design intent. (In an older version of the rules, units didn't strike sites.)",
+        "text": "Sir Galahad's strike damage against units heals you.\n\nNearby allies take no damage from Demons, Spirits, and Undead."
+      }
+    ],
+    "finish": "Curio",
+    "flavorText": "",
+    "hasBack": false,
+    "keywords": [],
+    "label": "Gilded",
+    "life": null,
+    "mechanics": [
+      "Heal",
+      "Protect"
+    ],
+    "name": "Sir Galahad",
+    "number": 4,
+    "printedAt": "2024-10-04T07:00:00.000Z",
+    "product": "Booster",
+    "provenance": "https://www.collectorarthouse.com/curio/arthurian-legends/gilded-sir-galahad",
+    "rarity": "Unique",
+    "rulesText": "Sir Galahad's strike damage against units heals you.\r\n\r\nNearby allies take no damage from Demons, Spirits, and Undead.",
+    "set": "Arthurian Legends",
+    "setCode": "004",
+    "slot": "Unique",
+    "slug": "004-sir_galahad-b-c",
+    "subTypes": [
+      "Mortal"
+    ],
+    "thresholds": {
+      "air": 2,
+      "earth": 2,
+      "fire": 0,
+      "water": 0
+    },
+    "type": "Minion",
+    "typeText": "",
+    "umbrellas": [
+      "Knight"
+    ]
+  },
+  {
+    "artist": "Elvira Shakirova",
+    "attack": 3,
+    "baseSlug": "004-sir_gawain-b-s",
+    "category": "Spell",
+    "cost": 4,
+    "defence": 5,
+    "elements": [
+      "Earth",
+      "Fire",
+      "Water"
+    ],
+    "finish": "Curio",
+    "flavorText": "",
+    "hasBack": false,
+    "keywords": [],
+    "label": "Gilded",
+    "life": null,
+    "mechanics": [
+      "Draw",
+      "Protect"
+    ],
+    "name": "Sir Gawain",
+    "number": 4,
+    "printedAt": "2024-10-04T07:00:00.000Z",
+    "product": "Booster",
+    "provenance": "https://www.collectorarthouse.com/curio/arthurian-legends/gilded-sir-gawain",
+    "rarity": "Unique",
+    "rulesText": "Sir Gawain takes damage for other adjacent allies. If he dies from damage taken this way, draw a card.",
+    "set": "Arthurian Legends",
+    "setCode": "004",
+    "slot": "Elite",
+    "slug": "004-sir_gawain-b-c",
+    "subTypes": [
+      "Mortal"
+    ],
+    "thresholds": {
+      "air": 0,
+      "earth": 2,
+      "fire": 1,
+      "water": 1
+    },
+    "type": "Minion",
+    "typeText": "",
+    "umbrellas": [
+      "Knight"
+    ]
+  },
+  {
+    "artist": "Elvira Shakirova",
+    "attack": 4,
+    "baseSlug": "004-sir_kay-b-s",
+    "category": "Spell",
+    "cost": 4,
+    "defence": 4,
+    "elements": [
+      "Air",
+      "Earth",
+      "Fire"
+    ],
+    "finish": "Curio",
+    "flavorText": "",
+    "hasBack": false,
+    "keywords": [],
+    "label": "Gilded",
+    "life": null,
+    "mechanics": [
+      "Untap"
+    ],
+    "name": "Sir Kay",
+    "number": 4,
+    "printedAt": "2024-10-04T07:00:00.000Z",
+    "product": "Booster",
+    "provenance": "https://www.collectorarthouse.com/curio/arthurian-legends/gilded-sir-kay",
+    "rarity": "Unique",
+    "rulesText": "Whenever Sir Kay targets a weaker minion, he untaps.",
+    "set": "Arthurian Legends",
+    "setCode": "004",
+    "slot": "Elite",
+    "slug": "004-sir_kay-b-c",
+    "subTypes": [
+      "Mortal"
+    ],
+    "thresholds": {
+      "air": 1,
+      "earth": 1,
+      "fire": 2,
+      "water": 0
+    },
+    "type": "Minion",
+    "typeText": "",
+    "umbrellas": [
+      "Knight"
+    ]
+  },
+  {
+    "artist": "Elvira Shakirova",
+    "attack": 4,
+    "baseSlug": "004-sir_lancelot-b-s",
+    "category": "Spell",
+    "cost": 6,
+    "defence": 6,
+    "elements": [
+      "Earth",
+      "Fire"
+    ],
+    "finish": "Curio",
+    "flavorText": "",
+    "hasBack": false,
+    "keywords": [
+      "Lance"
+    ],
+    "label": "Gilded",
+    "life": null,
+    "mechanics": [
+      "Fight",
+      "Untap"
+    ],
+    "name": "Sir Lancelot",
+    "number": 4,
+    "printedAt": "2024-10-04T07:00:00.000Z",
+    "product": "Booster",
+    "provenance": "https://www.collectorarthouse.com/curio/arthurian-legends/gilded-sir-lancelot",
+    "rarity": "Unique",
+    "rulesText": "Lance\r\n\r\nWhenever Sir Lancelot fights for the first time each turn, untap him.",
+    "set": "Arthurian Legends",
+    "setCode": "004",
+    "slot": "Unique",
+    "slug": "004-sir_lancelot-b-c",
+    "subTypes": [
+      "Mortal"
+    ],
+    "thresholds": {
+      "air": 0,
+      "earth": 2,
+      "fire": 2,
+      "water": 0
+    },
+    "type": "Minion",
+    "typeText": "",
+    "umbrellas": [
+      "Knight"
+    ]
+  },
+  {
+    "artist": "Elvira Shakirova",
+    "attack": 4,
+    "baseSlug": "004-sir_mordred-b-s",
+    "category": "Spell",
+    "cost": 6,
+    "defence": 4,
+    "elements": [
+      "Fire",
+      "Water"
+    ],
+    "finish": "Curio",
+    "flavorText": "",
+    "hasBack": false,
+    "keywords": [
+      "Genesis",
+      "Deathrite"
+    ],
+    "label": "Gilded",
+    "life": null,
+    "mechanics": [
+      "Removal"
+    ],
+    "name": "Sir Mordred",
+    "number": 4,
+    "printedAt": "2024-10-04T07:00:00.000Z",
+    "product": "Booster",
+    "provenance": "https://www.collectorarthouse.com/curio/arthurian-legends/gilded-sir-mordred",
+    "rarity": "Unique",
+    "rulesText": "Genesis & Deathrite → Kill target adjacent enemy minion.",
+    "set": "Arthurian Legends",
+    "setCode": "004",
+    "slot": "Unique",
+    "slug": "004-sir_mordred-b-c",
+    "subTypes": [
+      "Mortal"
+    ],
+    "thresholds": {
+      "air": 0,
+      "earth": 0,
+      "fire": 2,
+      "water": 2
+    },
+    "type": "Minion",
+    "typeText": "",
+    "umbrellas": [
+      "Knight"
+    ]
+  },
+  {
+    "artist": "Elvira Shakirova",
+    "attack": 3,
+    "baseSlug": "004-sir_morien-b-s",
+    "category": "Spell",
+    "cost": 4,
+    "defence": 3,
+    "elements": [
+      "Earth",
+      "Fire"
+    ],
+    "finish": "Curio",
+    "flavorText": "",
+    "hasBack": false,
+    "keywords": [
+      "Genesis"
+    ],
+    "label": "Gilded",
+    "life": null,
+    "mechanics": [
+      "Protect",
+      "Summon"
+    ],
+    "name": "Sir Morien",
+    "number": 4,
+    "printedAt": "2024-10-04T07:00:00.000Z",
+    "product": "Booster",
+    "provenance": "https://www.collectorarthouse.com/curio/arthurian-legends/gilded-sir-morien",
+    "rarity": "Unique",
+    "rulesText": "Genesis → Summon two Foot Soldier tokens here.\r\n\r\nEnemy projectiles can't enter here.",
+    "set": "Arthurian Legends",
+    "setCode": "004",
+    "slot": "Elite",
+    "slug": "004-sir_morien-b-c",
+    "subTypes": [
+      "Mortal"
+    ],
+    "thresholds": {
+      "air": 0,
+      "earth": 1,
+      "fire": 2,
+      "water": 0
+    },
+    "type": "Minion",
+    "typeText": "",
+    "umbrellas": [
+      "Knight"
+    ]
+  },
+  {
+    "artist": "Elvira Shakirova",
+    "attack": 4,
+    "baseSlug": "004-sir_perceval-b-s",
+    "category": "Spell",
+    "cost": 4,
+    "defence": 5,
+    "elements": [
+      "Air",
+      "Earth"
+    ],
+    "finish": "Curio",
+    "flavorText": "",
+    "hasBack": false,
+    "keywords": [
+      "Genesis"
+    ],
+    "label": "Gilded",
+    "life": null,
+    "mechanics": [
+      "Draw"
+    ],
+    "name": "Sir Perceval",
+    "number": 4,
+    "printedAt": "2024-10-04T07:00:00.000Z",
+    "product": "Booster",
+    "provenance": "https://www.collectorarthouse.com/curio/arthurian-legends/gilded-sir-percival",
+    "rarity": "Unique",
+    "rulesText": "Genesis → An opponent chooses a site.\r\n\r\nWhen Sir Perceval enters that site, draw a card, then reactivate his Genesis ability.",
+    "set": "Arthurian Legends",
+    "setCode": "004",
+    "slot": "Elite",
+    "slug": "004-sir_perceval-b-c",
+    "subTypes": [
+      "Mortal"
+    ],
+    "thresholds": {
+      "air": 1,
+      "earth": 2,
+      "fire": 0,
+      "water": 0
+    },
+    "type": "Minion",
+    "typeText": "",
+    "umbrellas": [
+      "Knight"
+    ]
+  },
+  {
+    "artist": "Elvira Shakirova",
+    "attack": 2,
+    "baseSlug": "004-sir_tristan-b-s",
+    "category": "Spell",
+    "cost": 5,
+    "defence": 4,
+    "elements": [
+      "Air",
+      "Fire",
+      "Water"
+    ],
+    "finish": "Curio",
+    "flavorText": "",
+    "hasBack": false,
+    "keywords": [],
+    "label": "Gilded",
+    "life": null,
+    "mechanics": [
+      "Disable"
+    ],
+    "name": "Sir Tristan",
+    "number": 4,
+    "printedAt": "2024-10-04T07:00:00.000Z",
+    "product": "Booster",
+    "provenance": "https://www.collectorarthouse.com/curio/arthurian-legends/gilded-sir-tristan",
+    "rarity": "Unique",
+    "rulesText": "Once on your turn, Sir Tristan may tap target nearby enemy minion. That enemy doesn't untap the next time it would.",
+    "set": "Arthurian Legends",
+    "setCode": "004",
+    "slot": "Elite",
+    "slug": "004-sir_tristan-b-c",
+    "subTypes": [
+      "Mortal"
+    ],
+    "thresholds": {
+      "air": 2,
+      "earth": 0,
+      "fire": 1,
+      "water": 1
+    },
+    "type": "Minion",
+    "typeText": "",
+    "umbrellas": [
+      "Knight"
+    ]
+  },
+  {
+    "artist": "Jussi Pylkäs",
+    "attack": null,
+    "category": "Spell",
+    "cost": null,
+    "defence": null,
+    "elements": [],
+    "finish": "Curio",
+    "flavorText": "",
+    "hasBack": false,
+    "keywords": [],
+    "label": "Full art, no text",
+    "life": null,
+    "name": "Site Trolls",
+    "number": 4,
+    "printedAt": "2024-10-04T07:00:00.000Z",
+    "product": "Booster",
+    "provenance": "https://www.collectorarthouse.com/curio/arthurian-legends/site-trolls",
+    "rarity": "Curio",
+    "rulesText": "",
+    "set": "Arthurian Legends",
+    "setCode": "004",
+    "slot": null,
+    "slug": "004-site_trolls-b-c",
+    "subTypes": [],
+    "thresholds": {
+      "air": 0,
+      "earth": 0,
+      "fire": 0,
+      "water": 0
+    },
+    "type": "Minion",
+    "typeText": "",
+    "umbrellas": []
+  },
+  {
+    "artist": "",
+    "attack": 1,
+    "baseSlug": "004-thankless_squire-b-s",
+    "category": "Spell",
+    "cost": 5,
+    "defence": 1,
+    "elements": [
+      "Earth"
+    ],
+    "finish": "Curio",
+    "flavorText": "",
+    "hasBack": false,
+    "keywords": [
+      "Immobile",
+      "Lance"
+    ],
+    "label": "Immobile Immobile",
+    "life": null,
+    "name": "Thankless Squire",
+    "number": 4,
+    "printedAt": "2024-10-04T07:00:00.000Z",
+    "product": "Booster",
+    "provenance": "https://www.collectorarthouse.com/curio/arthurian-legends/thankless-squire",
+    "rarity": "Ordinary",
+    "rulesText": "Lance, Lance, Lance, Immobile",
+    "set": "Arthurian Legends",
+    "setCode": "004",
+    "slot": "Ordinary",
+    "slug": "004-thankless_squire-b-c",
+    "subTypes": [
+      "Mortal"
+    ],
+    "thresholds": {
+      "air": 0,
+      "earth": 2,
+      "fire": 0,
+      "water": 0
+    },
+    "type": "Minion",
+    "typeText": "",
+    "umbrellas": []
+  },
+  {
+    "artist": "Melissa Benson",
+    "attack": 3,
+    "baseSlug": "004-the_green_knight-b-s",
+    "category": "Spell",
+    "cost": 6,
+    "defence": 7,
+    "elements": [
+      "Water"
+    ],
+    "finish": "Curio",
+    "flavorText": "",
+    "hasBack": false,
+    "keywords": [
+      "Deathrite"
+    ],
+    "label": "Benson art",
+    "life": null,
+    "mechanics": [
+      "Fight"
+    ],
+    "name": "The Green Knight",
+    "number": 4,
+    "printedAt": "2024-10-04T07:00:00.000Z",
+    "product": "Booster",
+    "provenance": "https://www.collectorarthouse.com/curio/arthurian-legends/the-green-knight",
+    "rarity": "Unique",
+    "rulesText": "Whenever an enemy minion can attack The Green Knight, it must.\r\n\r\nDeathrite → Strike target nearby enemy.",
+    "set": "Arthurian Legends",
+    "setCode": "004",
+    "slot": "Unique",
+    "slug": "004-the_green_knight-b-c",
+    "subTypes": [
+      "Mortal"
+    ],
+    "thresholds": {
+      "air": 0,
+      "earth": 0,
+      "fire": 0,
+      "water": 3
+    },
+    "type": "Minion",
+    "typeText": "",
+    "umbrellas": [
+      "Knight"
+    ]
+  },
+  {
+    "artist": "Elvira Shakirova",
+    "attack": null,
+    "category": "Spell",
+    "cost": null,
+    "defence": null,
+    "elements": [],
+    "finish": "Curio",
+    "flavorText": "",
+    "hasBack": false,
+    "keywords": [],
+    "label": "Gilded",
+    "life": null,
+    "name": "The Holy Grail",
+    "number": 4,
+    "printedAt": "2024-10-04T07:00:00.000Z",
+    "product": "Booster",
+    "provenance": "https://www.collectorarthouse.com/curio/arthurian-legends/gilded-the-holy-grail",
+    "rarity": "Curio",
+    "rulesText": "",
+    "set": "Arthurian Legends",
+    "setCode": "004",
+    "slot": null,
+    "slug": "004-the_holy_grail-b-c",
+    "subTypes": [],
+    "thresholds": {
+      "air": 0,
+      "earth": 0,
+      "fire": 0,
+      "water": 0
+    },
+    "type": "Artifact",
+    "typeText": "",
+    "umbrellas": []
+  },
+  {
+    "artist": "",
+    "attack": 3,
+    "baseSlug": "004-troll_bridge-b-s",
+    "category": "Site",
+    "cost": null,
+    "defence": 3,
+    "elements": [
+      "Water"
+    ],
+    "finish": "Curio",
+    "flavorText": "",
+    "hasBack": false,
+    "keywords": [],
+    "label": "Toll Bridge",
+    "life": null,
+    "mechanics": [
+      "Fight"
+    ],
+    "name": "Troll Bridge",
+    "number": 4,
+    "printedAt": "2024-10-04T07:00:00.000Z",
+    "product": "Booster",
+    "provenance": "https://www.collectorarthouse.com/curio/arthurian-legends/toll-bridge",
+    "rarity": "Exceptional",
+    "rulesText": "The first time a lone enemy enters here each turn, strike it unless they discard a card.",
+    "set": "Arthurian Legends",
+    "setCode": "004",
+    "slot": "Exceptional",
+    "slug": "004-troll_bridge-b-c",
+    "subTypes": [],
+    "thresholds": {
+      "air": 0,
+      "earth": 0,
+      "fire": 0,
+      "water": 1
+    },
+    "type": "Site",
+    "typeText": "",
+    "umbrellas": []
+  },
+  {
+    "artist": "Heidi Taillefer",
+    "attack": null,
+    "category": "Spell",
+    "cost": null,
+    "defence": null,
+    "elements": [],
+    "finish": "Curio",
+    "flavorText": "",
+    "hasBack": false,
+    "keywords": [],
+    "label": "Gold frame",
+    "life": null,
+    "name": "Unladen Swallow",
+    "number": 4,
+    "printedAt": "2024-10-04T07:00:00.000Z",
+    "product": "Booster",
+    "provenance": "https://www.collectorarthouse.com/curio/arthurian-legends/unladen-swallow",
+    "rarity": "Curio",
+    "rulesText": "",
+    "set": "Arthurian Legends",
+    "setCode": "004",
+    "slot": null,
+    "slug": "004-unladen_swallow-b-c",
+    "subTypes": [],
+    "thresholds": {
+      "air": 0,
+      "earth": 0,
+      "fire": 0,
+      "water": 0
+    },
+    "type": "Minion",
+    "typeText": "",
+    "umbrellas": []
+  },
+  {
+    "artist": "Liz Danforth",
+    "attack": 5,
+    "baseSlug": "004-unseelie_court-b-s",
+    "category": "Spell",
+    "cost": 6,
+    "defence": 5,
+    "elements": [
+      "Air"
+    ],
+    "finish": "Curio",
+    "flavorText": "",
+    "hasBack": false,
+    "keywords": [],
+    "label": "Half-painted sketch",
+    "life": null,
+    "mechanics": [
+      "Discard"
+    ],
+    "name": "Unseelie Court",
+    "number": 4,
+    "printedAt": "2024-10-04T07:00:00.000Z",
+    "product": "Booster",
+    "provenance": "https://www.collectorarthouse.com/curio/arthurian-legends/unseelie-court-sketch",
+    "rarity": "Elite",
+    "rulesText": "At the start of your turn, players discard a spell for each Faerie in the realm.",
+    "set": "Arthurian Legends",
+    "setCode": "004",
+    "slot": "Elite",
+    "slug": "004-unseelie_court-b-c",
+    "subTypes": [
+      "Faerie"
+    ],
+    "thresholds": {
+      "air": 2,
+      "earth": 0,
+      "fire": 0,
+      "water": 0
+    },
+    "type": "Minion",
+    "typeText": "",
+    "umbrellas": []
+  },
+  {
+    "artist": "",
+    "attack": 1,
+    "baseSlug": "004-weightless_squire-b-s",
+    "category": "Spell",
+    "cost": 3,
+    "defence": 1,
+    "elements": [
+      "Air"
+    ],
+    "finish": "Curio",
+    "flavorText": "",
+    "hasBack": false,
+    "keywords": [
+      "Airborne",
+      "Lance"
+    ],
+    "label": "Airborne text",
+    "life": null,
+    "name": "Weightless Squire",
+    "number": 4,
+    "printedAt": "2024-10-04T07:00:00.000Z",
+    "product": "Booster",
+    "provenance": "https://www.collectorarthouse.com/curio/arthurian-legends/weightless-squire",
+    "rarity": "Ordinary",
+    "rulesText": "Airborne, Lance",
+    "set": "Arthurian Legends",
+    "setCode": "004",
+    "slot": "Ordinary",
+    "slug": "004-weightless_squire-b-c",
+    "subTypes": [
+      "Mortal",
+      "Faerie"
+    ],
+    "thresholds": {
+      "air": 1,
+      "earth": 0,
+      "fire": 0,
+      "water": 0
+    },
+    "type": "Minion",
+    "typeText": "",
+    "umbrellas": []
+  },
+  {
+    "artist": "Séverine Pineaux",
+    "attack": null,
+    "baseSlug": "004-wizards_den-b-s",
+    "category": "Site",
+    "cost": null,
+    "defence": null,
+    "elements": [],
+    "finish": "Curio",
+    "flavorText": "",
+    "hasBack": false,
+    "keywords": [
+      "Genesis"
+    ],
+    "label": "Japanese text",
+    "life": null,
+    "mechanics": [
+      "Discard",
+      "Draw"
+    ],
+    "name": "Wizard's Den",
+    "number": 4,
+    "printedAt": "2024-10-04T07:00:00.000Z",
+    "product": "Booster",
+    "provenance": "https://www.collectorarthouse.com/curio/arthurian-legends/wizard's-den",
+    "rarity": "Elite",
+    "rulesText": "Genesis → Draw a spell. Discard a spell when this site is first attacked successfully.",
+    "set": "Arthurian Legends",
+    "setCode": "004",
+    "slot": "Elite",
+    "slug": "004-wizards_den-b-c",
+    "subTypes": [],
+    "thresholds": {
+      "air": 0,
+      "earth": 0,
+      "fire": 0,
+      "water": 0
+    },
+    "type": "Site",
+    "typeText": "",
+    "umbrellas": []
+  },
+  {
+    "artist": "Quinton Hoover",
+    "attack": 5,
+    "baseSlug": "004-wyvern-b-s",
+    "category": "Spell",
+    "cost": 6,
+    "defence": 5,
+    "elements": [
+      "Earth"
+    ],
+    "finish": "Curio",
+    "flavorText": "",
+    "hasBack": false,
+    "keywords": [
+      "Airborne"
+    ],
+    "label": "Hoover art",
+    "life": null,
+    "name": "Wyvern",
+    "number": 4,
+    "printedAt": "2024-10-04T07:00:00.000Z",
+    "product": "Booster",
+    "provenance": "https://www.collectorarthouse.com/curio/arthurian-legends/wyvern",
+    "rarity": "Exceptional",
+    "rulesText": "Airborne",
+    "set": "Arthurian Legends",
+    "setCode": "004",
+    "slot": "Exceptional",
+    "slug": "004-wyvern-b-c",
+    "subTypes": [
+      "Beast",
+      "Dragon"
+    ],
+    "thresholds": {
+      "air": 0,
+      "earth": 2,
+      "fire": 0,
+      "water": 0
+    },
+    "type": "Minion",
+    "typeText": "",
+    "umbrellas": []
+  },
+  {
+    "artist": "Elwira Pawlikowska",
+    "attack": null,
+    "baseSlug": "006-city_of_glass-b-s",
+    "category": "Site",
+    "cost": null,
+    "defence": null,
+    "elements": [],
+    "finish": "Curio",
+    "flavorText": "",
+    "hasBack": false,
+    "keywords": [],
+    "label": "Translucent card",
+    "life": null,
+    "mechanics": [
+      "Mana"
+    ],
+    "name": "City of Glass",
+    "number": 6,
+    "printedAt": "2025-12-05T07:00:00.000Z",
+    "product": "Booster",
+    "provenance": "https://www.collectorarthouse.com/curio/gothic/city-of-glass",
+    "rarity": "Unique",
+    "rulesText": "(A) — Provides (2) instead but is destroyed when damaged.",
+    "set": "Gothic",
+    "setCode": "006",
+    "slot": "Unique",
+    "slug": "006-city_of_glass-b-c",
+    "subTypes": [],
+    "thresholds": {
+      "air": 0,
+      "earth": 0,
+      "fire": 0,
+      "water": 0
+    },
+    "type": "Site",
+    "typeText": "",
+    "umbrellas": []
+  },
+  {
+    "artist": "Pedro Ferreira",
+    "attack": null,
+    "baseSlug": "006-desecrate-b-s",
+    "category": "Spell",
+    "cost": 2,
+    "defence": null,
+    "elements": [
+      "Air"
+    ],
+    "finish": "Curio",
+    "flavorText": "",
+    "hasBack": false,
+    "keywords": [],
+    "label": "No pentagram",
+    "life": null,
+    "mechanics": [
+      "Collection",
+      "Terraform"
+    ],
+    "name": "Desecrate",
+    "number": 6,
+    "printedAt": "2025-12-05T07:00:00.000Z",
+    "product": "Booster",
+    "provenance": "https://www.collectorarthouse.com/curio/gothic/desecrate",
+    "rarity": "Exceptional",
+    "rulesText": "An Evil ally strikes its site, then may transform it into a Desecrated Ground from your collection.",
+    "set": "Gothic",
+    "setCode": "006",
+    "slot": "Exceptional",
+    "slug": "006-desecrate-b-c",
+    "subTypes": [],
+    "thresholds": {
+      "air": 2,
+      "earth": 0,
+      "fire": 0,
+      "water": 0
+    },
+    "type": "Magic",
+    "typeText": "",
+    "umbrellas": []
+  },
+  {
+    "artist": "Scott Kirschner",
+    "attack": 3,
+    "baseSlug": "006-fallen_angel-b-s",
+    "category": "Spell",
+    "cost": 4,
+    "defence": 3,
+    "elements": [
+      "Fire"
+    ],
+    "finish": "Curio",
+    "flavorText": "",
+    "hasBack": false,
+    "keywords": [
+      "Airborne"
+    ],
+    "label": "Kirschner art",
+    "life": null,
+    "mechanics": [
+      "Buff"
+    ],
+    "name": "Fallen Angel",
+    "number": 6,
+    "printedAt": "2025-12-05T07:00:00.000Z",
+    "product": "Booster",
+    "provenance": "https://www.collectorarthouse.com/curio/gothic/fallen-angel",
+    "rarity": "Exceptional",
+    "rulesText": "Airborne\r\n\r\nNearby allied Demons have +1 power.",
+    "set": "Gothic",
+    "setCode": "006",
+    "slot": "Exceptional",
+    "slug": "006-fallen_angel-b-c",
+    "subTypes": [
+      "Angel"
+    ],
+    "thresholds": {
+      "air": 0,
+      "earth": 0,
+      "fire": 2,
+      "water": 0
+    },
+    "type": "Minion",
+    "typeText": "",
+    "umbrellas": []
+  },
+  {
+    "artist": "",
+    "attack": null,
+    "baseSlug": "006-gift_of_the_frog-b-s",
+    "category": "Spell",
+    "cost": 2,
+    "defence": null,
+    "elements": [
+      "Water"
+    ],
+    "finish": "Curio",
+    "flavorText": "",
+    "hasBack": false,
+    "keywords": [],
+    "label": "Bow on the frog",
+    "life": null,
+    "mechanics": [
+      "Draw",
+      "Summon"
+    ],
+    "name": "Gift of the Frog",
+    "number": 6,
+    "printedAt": "2025-12-05T07:00:00.000Z",
+    "product": "Booster",
+    "provenance": "https://www.collectorarthouse.com/curio/gothic/gift-of-the-frog",
+    "rarity": "Ordinary",
+    "rulesText": "Summon a Frog token to an allied minion. Draw a spell.",
+    "set": "Gothic",
+    "setCode": "006",
+    "slot": "Ordinary",
+    "slug": "006-gift_of_the_frog-b-c",
+    "subTypes": [],
+    "thresholds": {
+      "air": 0,
+      "earth": 0,
+      "fire": 0,
+      "water": 2
+    },
+    "type": "Magic",
+    "typeText": "",
+    "umbrellas": []
+  },
+  {
+    "artist": "Drew Tucker",
+    "attack": 2,
+    "baseSlug": "006-gossamer_ghost-b-s",
+    "category": "Spell",
+    "cost": 2,
+    "defence": 2,
+    "elements": [
+      "Air"
+    ],
+    "finish": "Curio",
+    "flavorText": "",
+    "hasBack": false,
+    "keywords": [
+      "Disabled",
+      "Stealth"
+    ],
+    "label": "Tucker art",
+    "life": null,
+    "name": "Gossamer Ghost",
+    "number": 6,
+    "printedAt": "2025-12-05T07:00:00.000Z",
+    "product": "Booster",
+    "provenance": "https://www.collectorarthouse.com/curio/gothic/gossamer-ghost",
+    "rarity": "Ordinary",
+    "rulesText": "Stealth\r\n\r\nCan't be immobilized or disabled.",
+    "set": "Gothic",
+    "setCode": "006",
+    "slot": "Ordinary",
+    "slug": "006-gossamer_ghost-b-c",
+    "subTypes": [
+      "Spirit"
+    ],
+    "thresholds": {
+      "air": 2,
+      "earth": 0,
+      "fire": 0,
+      "water": 0
+    },
+    "type": "Minion",
+    "typeText": "",
+    "umbrellas": []
+  },
+  {
+    "artist": "Erik Olofsson",
+    "attack": 1,
+    "baseSlug": "006-realm_eater-b-s",
+    "category": "Avatar",
+    "cost": null,
+    "defence": 1,
+    "elements": [],
+    "finish": "Curio",
+    "flavorText": "",
+    "hasBack": false,
+    "keywords": [
+      "Immobile"
+    ],
+    "label": "Sketch",
+    "life": 20,
+    "mechanics": [
+      "Removal"
+    ],
+    "name": "Realm-Eater",
+    "number": 6,
+    "printedAt": "2025-12-05T07:00:00.000Z",
+    "product": "Booster",
+    "provenance": "https://www.collectorarthouse.com/curio/gothic/realm-eater-sketch",
+    "rarity": null,
+    "rulesText": "Tap → Play, draw, or digest a site.\r\n\r\nDestroys sites it successfully attacks, then becomes immobile until it digests.",
+    "set": "Gothic",
+    "setCode": "006",
+    "slot": "Unique",
+    "slug": "006-realm_eater-b-c",
+    "subTypes": [],
+    "thresholds": {
+      "air": 0,
+      "earth": 0,
+      "fire": 0,
+      "water": 0
+    },
+    "type": "Avatar",
+    "typeText": "",
+    "umbrellas": []
+  },
+  {
+    "artist": "Melissa Benson",
+    "attack": null,
+    "baseSlug": "006-the_manor_at_daperyll_hill-b-s",
+    "category": "Site",
+    "cost": null,
+    "defence": null,
+    "elements": [
+      "Air"
+    ],
+    "finish": "Curio",
+    "flavorText": "",
+    "hasBack": false,
+    "keywords": [],
+    "label": "Wine-label text",
+    "life": null,
+    "mechanics": [
+      "Damage",
+      "Heal"
+    ],
+    "name": "The Manor at Daperyll Hill",
+    "number": 6,
+    "printedAt": "2025-12-05T07:00:00.000Z",
+    "product": "Booster",
+    "provenance": "https://www.collectorarthouse.com/curio/gothic/the-manor-at-daperyll-hill",
+    "rarity": "Unique",
+    "rulesText": "(A)(A)(A)(A) — Once on your turn, this may deal 3 damage to target enemy here to heal you 3.",
+    "set": "Gothic",
+    "setCode": "006",
+    "slot": "Unique",
+    "slug": "006-the_manor_at_daperyll_hill-b-c",
+    "subTypes": [],
+    "thresholds": {
+      "air": 1,
+      "earth": 0,
+      "fire": 0,
+      "water": 0
+    },
+    "type": "Site",
+    "typeText": "",
+    "umbrellas": []
+  }
+]
